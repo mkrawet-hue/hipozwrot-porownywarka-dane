@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:46:20Z",
+ "generated_at": "2026-12-18T05:47:19Z",
  "rates": {
   "POLSTR1M": 3.5699,
   "WIBOR3M": 3.85,
@@ -22,7 +22,7 @@
    ],
    "conditions": "Warunki z ubezpieczeniem na życie i nieruchomości z oferty banku oraz kontem z wpływami min. 2500 zł miesięcznie; bez ubezpieczenia na życie prowizja jest wyższa niż 0%.",
    "source_url": "https://www.bnpparibas.pl/klienci-indywidualni/kredyty/kredyt-hipoteczny-z-niska-marza",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "life_insurance": {
     "pct_of_amount_monthly": 0.04,
     "label": "Pakiet Cardif życie i zdrowie, 0,04% kwoty kredytu miesięcznie"
@@ -60,7 +60,7 @@
    ],
    "conditions": "Warunki z ubezpieczeniem na życie i nieruchomości z oferty banku oraz kontem z wpływami min. 2500 zł miesięcznie; bez ubezpieczenia na życie prowizja jest wyższa niż 0%. Stała stopa przez 5 lat, potem zmienna.",
    "source_url": "https://www.bnpparibas.pl/klienci-indywidualni/kredyty/kredyt-hipoteczny-z-niska-marza",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "life_insurance": {
     "pct_of_amount_monthly": 0.04,
     "label": "Pakiet Cardif życie i zdrowie, 0,04% kwoty kredytu miesięcznie"
@@ -96,7 +96,7 @@
    ],
    "conditions": "Wymagane ubezpieczenie na życie i nieruchomości oraz usługi dodatkowe banku; bez prowizji.",
    "source_url": "https://www.credit-agricole.pl/klienci-indywidualni/kredyty-hipoteczne",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "appraisal": 590
   },
   {
@@ -117,7 +117,7 @@
    ],
    "conditions": "Wymagane ubezpieczenie na życie i nieruchomości oraz usługi dodatkowe banku; bez prowizji. Stała stopa przez 7 lat, potem zmienna.",
    "source_url": "https://www.credit-agricole.pl/klienci-indywidualni/kredyty-hipoteczne",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "appraisal": 590
   },
   {
@@ -145,7 +145,7 @@
     "condition": "regularne wpływy na konto"
    },
    "source_url": "https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kredyt-hipoteczny/oferty-i-oprocentowanie",
-   "data_date": "2026-12-17"
+   "data_date": "2026-12-18"
   },
   {
    "bank": "ING Bank Śląski",
@@ -161,7 +161,7 @@
     "fee_monthly": 0,
     "condition": "regularne wpływy na konto"
    },
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "conditions": "Wymagane konto osobiste w ING z regularnymi wpływami, zawarcie umowy ubezpieczenia (program Bezpieczny Kredyt) i dostęp do bankowości internetowej. Kredyt od 100 000 zł; oferta do 20.12.2026.",
    "slug": "ing-najlepiej-na-swoim-latwy-start-zmienne",
    "product": "Najlepiej na swoim – Łatwy start",
@@ -178,7 +178,7 @@
   {
    "commission": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "mbank-elastyczna-hipoteka-zmienne",
    "bank": "mBank",
    "product": "Elastyczna Hipoteka – segment Intensive",
@@ -205,7 +205,7 @@
   {
    "commission": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "mbank-stala-pewnosc-5-lat",
    "bank": "mBank",
    "product": "Stała Pewność – segment Intensive, stała stopa 5 lat",
@@ -234,7 +234,7 @@
   {
    "commission": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "millennium-kredyt-hipoteczny-stale-5-lat",
    "bank": "Bank Millennium",
    "product": "Kredyt hipoteczny – stała stopa 5 lat",
@@ -259,7 +259,7 @@
   {
    "commission": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "ing-najlepiej-na-swoim-latwy-start-stale-5-lat",
    "bank": "ING Bank Śląski",
    "product": "Najlepiej na swoim – Łatwy start, stała stopa 5 lat",
@@ -312,7 +312,7 @@
     "condition": "regularne wpływy na konto"
    },
    "source_url": "https://www.ing.pl/indywidualni/kredyty-i-pozyczki/kredyt-hipoteczny/oferty-i-oprocentowanie",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "fixed_years": 5
   },
   {
@@ -320,7 +320,7 @@
    "commission": 0,
    "min_amount": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "conditions": "Wymagane bezpłatne konto osobiste w UniCredit i ubezpieczenie nieruchomości z cesją na bank; ubezpieczenie na życie nie jest wymagane; bez prowizji.",
    "source_url": "https://unicredit.pl/indywidualni/kredyty/kredyt-hipoteczny-mieszkaniowy",
    "slug": "unicredit-kredyt-hipoteczny-zmienne",
@@ -338,7 +338,7 @@
    "commission": 0,
    "min_amount": 0,
    "index": "POLSTR1M",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "conditions": "Wymagane bezpłatne konto osobiste w UniCredit i ubezpieczenie nieruchomości z cesją na bank; ubezpieczenie na życie nie jest wymagane; bez prowizji.",
    "source_url": "https://unicredit.pl/indywidualni/kredyty/kredyt-hipoteczny-mieszkaniowy",
    "slug": "unicredit-kredyt-hipoteczny-stale-5-lat",
@@ -360,7 +360,7 @@
    "index": "POLSTR1M",
    "conditions": "Oferta standardowa banku, prowizja 0%; rachunek w BOŚ Banku kosztuje 9 zł miesięcznie, bez opłaty po spełnieniu warunków banku.",
    "source_url": "https://www.bosbank.pl/klient-indywidualny/pozyczki-i-kredyty/eko-hipoteka/kredyt-hipoteczny",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "bos-twoj-dom-plus-zmienne",
    "rate_type": "variable",
    "tiers": [
@@ -381,7 +381,7 @@
    "index": "POLSTR1M",
    "conditions": "Oferta standardowa banku, prowizja 0%; rachunek w BOŚ Banku kosztuje 9 zł miesięcznie, bez opłaty po spełnieniu warunków banku.",
    "source_url": "https://www.bosbank.pl/klient-indywidualny/pozyczki-i-kredyty/eko-hipoteka/kredyt-hipoteczny",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "bos-twoj-dom-plus-stale-5-lat",
    "rate_type": "fixed",
    "fixed_years": 5,
@@ -400,7 +400,7 @@
    "commission": 0,
    "conditions": "Konto osobiste w Alior Banku z wpływami min. 3 000 zł miesięcznie, min. 5 płatności kartą lub BLIK-iem w każdym miesiącu, ubezpieczenie na życie i aplikacja Alior Mobile. Oferta obowiązuje do odwołania.",
    "source_url": "https://www.aliorbank.pl/klienci-indywidualni/kredyty-hipoteczne/wlasne-m-w-wielkim-miescie.html",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "alior-wlasne-m-zmienne",
    "rate_type": "variable",
    "tiers": [
@@ -417,7 +417,7 @@
    "commission": 0,
    "conditions": "Konto osobiste w Alior Banku z wpływami min. 3 000 zł miesięcznie, min. 5 płatności kartą lub BLIK-iem w każdym miesiącu, ubezpieczenie na życie i aplikacja Alior Mobile. Oferta obowiązuje do odwołania.",
    "source_url": "https://www.aliorbank.pl/klienci-indywidualni/kredyty-hipoteczne/wlasne-m-w-wielkim-miescie.html",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "slug": "alior-wlasne-m-stale-5-lat",
    "rate_type": "fixed",
    "fixed_years": 5,
@@ -452,7 +452,7 @@
    ],
    "conditions": "Wymagane konto W Twoim Stylu z kartą i bankowością elektroniczną, ubezpieczenie nieruchomości oraz ubezpieczenie na życie z oferty banku na min. 5 lat; stawki obowiązują w tygodniu 14–20.12.2026.",
    "source_url": "https://www.bankbps.pl/klient-indywidualny/kredyty/kredyt-moj-dom",
-   "data_date": "2026-12-17",
+   "data_date": "2026-12-18",
    "valid_to": "2026-12-20"
   }
  ]
